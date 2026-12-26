@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "mxtune.app",
+      "sha256_cert_fingerprints": [
+        "44:3E:75:8A:C5:48:4F:7D:23:74:CD:6C:BB:41:71:47:7A:3E:BC:A4:38:BB:E7:EC:14:A1:68:1B:30:BF:30:B3"
+      ]
+    }
+  }
+]
