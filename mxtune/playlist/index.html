@@ -73,15 +73,10 @@ const fragment = location.hash;
 const invite = /^#a=[0-9a-f]{64}&p=[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}&n=[A-Za-z0-9_-]{1,2000}$/;
 if (invite.test(fragment)) {
   const canonical = 'm1xamm.github.io/mxtune/playlist' + fragment;
-  const android = /Android/i.test(navigator.userAgent);
   const open = document.getElementById('open');
-  open.href = android
-    ? 'intent://' + canonical + '#Intent;scheme=https;package=mxtune.app;end'
-    : 'https://' + canonical;
-  open.hidden = !android;
-  document.getElementById('status').textContent = android
-    ? 'Добавьте плейлист из приглашения.'
-    : 'Откройте эту ссылку на устройстве Android.';
+  open.href = 'intent://' + canonical + '#Intent;scheme=https;package=mxtune.app;end';
+  open.hidden = false;
+  document.getElementById('status').textContent = 'Подтвердите добавление в приложении.';
 }
 </script>
 </body>
